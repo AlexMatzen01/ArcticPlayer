@@ -11,17 +11,10 @@
 *.gch
 *.pch
 
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
 # Compiled Dynamic libraries
 *.so
 *.dylib
 *.dll
-*.so.*
 
 # Fortran module files
 *.mod
@@ -37,32 +30,82 @@
 *.exe
 *.out
 *.app
+*.ipa
+*.x86
+*.x86_64
 
-# Build directories
-[Bb]uild/
-[Bb]uild-*/
-cmake-build-*/
-
-# CMake generated files
-CMakeFiles/
+# CMake build directories and generated files
+build/
+build-*/
+CMakeLists.txt.user*
 CMakeCache.txt
+CMakeFiles/
 cmake_install.cmake
-Makefile
 install_manifest.txt
 compile_commands.json
+*.cmake
+!*.cmake.in
 
-# Temporary files
-*.tmp
-*.log
-*.bak
+# qmake build artifacts and generated files
+Makefile*
+*.pro.user*
+.qmake.stash
+object_script.*
+*_plugin_import.cpp
+
+# Qt generated files (MOC, UIC, RCC, QML cache)
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+.rcc/
+.qm/
+.qmlcache/
+*.qmlc
+*.jsc
+
+# Qt Creator
+*.user
+*.user.*
+*.autosave
+*.creator.user*
+
+# Visual Studio / MSVC
+.vs/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.sdf
+*.suo
+*.tlog
+*.ilk
+*.pdb
+*.iobj
+*.ipdb
+*.exp
+*.lastbuildstate
+
+# CLion / JetBrains
+.idea/
+cmake-build-*/
+
+# Ninja / Make
+.ninja_deps
+.ninja_log
+build.ninja
+
+# Packaging / Deployment artifacts
+*.dmg
+*.pkg
+*.msi
+*.deb
+*.rpm
+*.AppImage
+
+# OS & Editor temporary files
+.DS_Store
+Thumbs.db
 *.swp
-
-# vcpkg
-vcpkg_installed/
-
-# debug information files
-*.dwo
-
-# test output & cache
-Testing/
-.cache/
+*.swo
+*~
